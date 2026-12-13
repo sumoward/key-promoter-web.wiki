@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — Content script click matcher, Shadow DOM tapering toast, shared rule engine, and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Built-in sites, custom JSON rules, tapering behavior, permissions, and privacy model
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Shadow DOM isolation, selector/ARIA rule engines, and tapering nudge state in Chrome MV3
+
 ## What Was Explored Here
 
 - Matching clicks against built-in and custom CSS selectors, text/ARIA patterns, and URL path filters (`src/shared/matcher.ts`)
